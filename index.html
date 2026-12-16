@@ -2,95 +2,98 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <title>Мої захоплення</title>
+  <title>Портфоліо</title>
   <style>
-    body {
-      margin: 0;
-      background-color: #f5e6e6;
-      color: #4a0e0e;
+    table {
+      width: 1000px;
+      margin: 0 auto;
+      border-collapse: collapse;
       font-family: sans-serif;
     }
-
-    .header {
-      background-color: #822222;
+    td {
+      border: 2px solid #4a0e0e;
+      padding: 15px;
+      vertical-align: top;
+    }
+    .heder {
+      background: #822222;
+      color: #fff5f5;
+      height: 100px;
+      text-align: center;
+      font-size: 40px;
+      vertical-align: middle;
+    }
+    .menu {
+      height: 60px;
+      background: #a33636;
       color: #fff5f5;
       text-align: center;
-      font-size: 38px;
-      font-weight: bold;
-      padding: 20px;
-      width: 960px;
-      margin: 20px auto;
-      box-sizing: border-box;
-    }
-
-    .box {
-      background-color: #f5e6e6;
-      padding: 20px;
-      overflow: hidden;
-      width: 1000px;
-      margin: 0 auto 20px auto;
-      border: 2px solid #4a0e0e;
-      box-sizing: border-box;
-    }
-
-    .box img {
-      float: left;
-      width: 230px;
-      height: 155px;
-      object-fit: cover;
-      margin-right: 25px;
-    }
-
-    .box h2 {
-      margin-top: 0;
-      margin-bottom: 10px;
       font-size: 24px;
-      color: #2b0909;
+      width: 33.33%;
+      vertical-align: middle;
     }
-
-    .box p {
-      margin: 0;
-      font-size: 18px;
-      line-height: 1.4;
-      color: #2b0909;
+    .menu-about {
+      width: 66.66%;
+    }
+    .photo {
+      height: 300px;
+      text-align: center;
+      background: #880000;
+      color: #fff5f5;
+      font-size: 20px;
+      vertical-align: middle;
+    }
+    .photo img {
+      width: 260px;
+      height: 260px;
+      object-fit: cover;
+      border: 2px solid #fff5f5;
+    }
+    .info {
+      height: 300px;
+      font-size: 22px;
+      background: #f5e6e6;
+      color: #4a0e0e;
+    }
+    .email {
+      height: 70px;
+      background: #822222;
+      color: #fff5f5;
+      text-align: center;
+      font-size: 22px;
+      vertical-align: middle;
     }
   </style>
 </head>
 <body>
 
-  <div class="header">Мої захоплення</div>
+  <table>
+    <tr>
+      <td colspan="3" class="heder">Портфоліо</td>
+    </tr>
 
-  <div class="box">
-    <img src="dance.jpg" alt="Танці">
-    <h2>Танці</h2>
-    <p>
-      Танці у мене в серці, а особливо напрям каверденсу) в мене своя команда з якою ми виступаємо й ведемо Tik Tok, Instagram та YouTube акаунти. Займаюсь цим вже 3 роки, до цього ще два східних танців.
-    </p>
-  </div>
+    <tr>
+      <td class="menu">фото</td>
+      <td colspan="2" class="menu menu-about">про мене</td>
+    </tr>
 
-  <div class="box">
-    <img src="music.jpg" alt="Музика">
-    <h2>Музика</h2>
-    <p>
-      Саме через любов до музики я пов'язала своє життя з танцями. Я ніколи не розстаюся зі своїми навушниками, обожнюю глибоки за змістом пісні, зазвичай іншомовні. Тільки знаючи переклад пісня моєе запасти в душу. Найулюбленіша це "Amygdala" Agust d
-    </p>
-  </div>
+    <tr>
+      <td class="photo">
+        <img src="IMG_20261028_195037_764.JPG" alt="Моє фото">
+      </td>
+      <td colspan="2" class="info">
+        <b>Моє життєве кредо:</b> Весь світ кастрюля, а ти прилиплий до дна рис!<br><br>
+        <b>Ім'я та прізвище:</b> Кулик Поліна<br>
+        <b>Дата народження:</b> 02.07.2009<br>
+        <b>Місце навчання:</b> Ніжинський міський ліцей<br>
+        <b>Сфери інтересів:</b> Книги, танці, кіно, тру крайм
+      </td>
+    </tr>
 
-  <div class="box">
-    <img src="horror.jpg" alt="Жахи">
-    <h2>Жахи</h2>
-    <p>
-      Я обожнюю кіно та особливо шанувальниця жахів. Найулюбленіша франшиза "Крик", та всестів Стівіна Кінга "Воно". Я не просто дивлюся фільми, а вивчаю кожну пасхалку та акторів, тож це неймовірно цікаво)
-    </p>
-  </div>
-
-  <div class="box">
-    <img src="books.jpg" alt="Книги">
-    <h2>Книги</h2>
-    <p>
-      Можливо взагалі не сходиться, але книги я люблю зазвичай романтичні) маю міні-бібліотеку. Найулюбленіша книга "Зіпсований", також читаю "Воно".
-    </p>
-  </div>
+    <tr>
+      <td colspan="3" class="email">Am2020morgan@gmail.com</td>
+    </tr>
+  </table>
 
 </body>
 </html>
